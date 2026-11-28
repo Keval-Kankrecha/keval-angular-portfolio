@@ -63,8 +63,8 @@ export class BioDataComponent implements OnInit, OnDestroy {
   photos: BioPhoto[] = [
     // He stands right of centre: trim only the empty wall on the left, so his
     // arm isn't cut and he lands near the middle of the frame.
-    { src: 'assets/bio-data/photo-3.jpg', position: '100% 50%' },
     { src: 'assets/bio-data/keval-2.jpg' },
+    { src: 'assets/bio-data/photo-3.jpg', position: '100% 50%' },
   ];
 
   readonly sections: BioSection[] = [
