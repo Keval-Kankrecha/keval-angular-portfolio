@@ -97,13 +97,13 @@
   flex-shrink: 0;
 }
 
-.arch {
-  width: 33mm;
+.portrait {
+  width: 41mm;
   height: 41mm;
   margin: 0 auto 3.5mm;
   padding: 1.6mm;
   border: 1px solid var(--gold);
-  border-radius: 999px 999px 3mm 3mm;
+  border-radius: 50%;
   background: linear-gradient(
     170deg,
     rgba(201, 162, 39, 0.16),
@@ -111,12 +111,12 @@
   );
 }
 
-.arch img {
+.portrait img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center top;
-  border-radius: 999px 999px 2mm 2mm;
+  border-radius: 50%;
   display: block;
 }
 
