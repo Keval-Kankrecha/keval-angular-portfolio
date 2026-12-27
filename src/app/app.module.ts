@@ -10,7 +10,6 @@ import { HomeComponent } from './home/home.component';
 import { HeaderComponent } from './header/header.component';
 import { AboutComponent } from './about/about.component';
 import { ContactFormComponent } from './contact-form/contact-form.component';
-import { BootScreenComponent } from './boot-screen/boot-screen.component';
 import { BioDataComponent } from './bio-data/bio-data.component';
 import { PortfolioComponent } from './pages/portfolio/portfolio.component';
 import { ReactiveFormsModule } from '@angular/forms';
@@ -51,7 +50,6 @@ import { diNodejsPlainWordmark } from '@ng-icons/devicon/plain';
     HeaderComponent,
     AboutComponent,
     ContactFormComponent,
-    BootScreenComponent,
     BioDataComponent,
     PortfolioComponent,
   ],

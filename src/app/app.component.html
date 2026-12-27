@@ -1,8 +1,1 @@
-<app-boot-screen
-  *ngIf="showBoot"
-  (bootComplete)="onBootComplete()"
-></app-boot-screen>
-
-<ng-container *ngIf="!showBoot">
-  <router-outlet></router-outlet>
-</ng-container>
+<router-outlet></router-outlet>

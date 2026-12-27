@@ -9,13 +9,6 @@ import { Component } from '@angular/core';
 export class AppComponent {
   title = 'keval-ng-portfolio';
 
-  // The boot animation belongs to the portfolio; /bio-data opens straight up.
-  showBoot = window.location.pathname.replace(/\/+$/, '') === '';
-
-  onBootComplete(): void {
-    this.showBoot = false;
-  }
-
   goToSection(id: string): void {
     const element = document.getElementById(id);
     if (element) {
